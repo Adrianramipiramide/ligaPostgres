@@ -6,7 +6,7 @@ import java.util.List;
 
 public interface EquipoRepository {
 
-    public void mostrarEquipos();
+    public List<Equipo> mostrarEquipos();
 
     public List<Jugador> mostrarJugadoresDeUnEquipo(String nombreEquipo);
 

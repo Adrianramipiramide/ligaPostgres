@@ -7,12 +7,14 @@ public class Jugador {
     String nombre;
     Date fechaNacimiento;
     String condicionFisica;
+    String nombreEquipo;
 
-    public Jugador(String dni, String nombre, Date fechaNacimiento, String condicionFisica) {
+    public Jugador(String dni, String nombre, Date fechaNacimiento, String condicionFisica,String nombreEquipo) {
         this.dni = dni;
         this.nombre = nombre;
         this.fechaNacimiento = fechaNacimiento;
         this.condicionFisica = condicionFisica;
+        this.nombreEquipo = nombreEquipo;
     }
 
     public String getDni() {

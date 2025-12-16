@@ -4,10 +4,12 @@ public class Equipo {
 
     String nombre;
     String localidad;
+    String liga;
 
-    public Equipo(String nombre, String localidad) {
+    public Equipo(String nombre, String localidad,String liga) {
         this.nombre = nombre;
         this.localidad = localidad;
+        this.liga = liga;
     }
 
     public String getNombre() {
