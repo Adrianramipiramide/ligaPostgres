@@ -32,7 +32,7 @@ public class EquipoRepositoryPostgres implements EquipoRepository {
     @Override
     public List<Jugador> mostrarJugadoresDeUnEquipo(String nombreEquipo) {
         List<Jugador> listaJugadores = new ArrayList<>();
-        String consulta = "select * from Equipo where nombreequipo like ?";
+        String consulta = "select * from Jugador where nombreequipo like ?";
         try{
             PreparedStatement statement = PostgresDBConnection.getInstance().prepareStatement(consulta);
             statement.setString(1,nombreEquipo);
